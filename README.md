@@ -1,0 +1,116 @@
+<div align="center">
+
+# Nyi Nyi Htut
+
+### Developer & Creator · Myanmar → Germany
+
+**Building language and community tools that help Myanmar people learn, connect, and feel at home in Germany.**
+
+> ဘာသာစကားက တံတားတစ်ခုပါ။ အဲ့ဒီတံတားကို မြန်မာလူမျိုးတွေ အလွယ်တကူ ဖြတ်ကူးနိုင်ဖို့ ကျွန်တော် တည်ဆောက်နေပါတယ်။
+
+[![Developer Profile](https://img.shields.io/badge/Developer_Profile-nyinyihtut.pages.dev-0f766e?style=for-the-badge)](https://nyinyihtut.pages.dev/)
+[![Deutsch Lernen bei mir](https://img.shields.io/badge/Deutsch_Lernen_bei_mir-Open_App-0891b2?style=for-the-badge)](https://nyihtut6667-hub.github.io/Lernen-bei-mir-/)
+[![Myitar Eain](https://img.shields.io/badge/Myitar_Eain-Community-7f1d1d?style=for-the-badge)](https://myitar-eain.vercel.app)
+
+</div>
+
+---
+
+## About Me
+
+Hello, I'm **Nyi Nyi Htut**, a developer and content creator from Myanmar, now based in Germany.
+
+I build practical digital products for Myanmar speakers — especially tools that make learning German easier and help our community find trustworthy information, services, and support in Germany.
+
+My work focuses on:
+
+- **Language learning** — clear, friendly German learning in Burmese and English
+- **Community technology** — safe, useful platforms for Myanmar people in Germany
+- **Mobile-first products** — fast, clean experiences designed for real phones
+- **Accessible design** — simple interfaces that anyone can understand and use
+
+---
+
+## Featured Projects
+
+### 🇩🇪 Deutsch Lernen bei mir
+
+A free German-learning app for Myanmar speakers, from **A1 to B2**, with Burmese and English explanations.
+
+**Highlights**
+
+- Vocabulary, grammar, flashcards, and structured lessons
+- Speaking practice, shadowing, pronunciation, and AI conversation support
+- Dictionary, Artikel Checker, and Verb Wheel
+- Survival phrases for everyday life in Germany
+- Web app and Android app with automatic content updates
+- Recorded German voice with Listen and Slow playback
+
+**Links:** [Open Web App](https://nyihtut6667-hub.github.io/Lernen-bei-mir-/) · [Android v2.0](https://lernen-update.nyihtut6667.workers.dev/Deutsch.Lernen.bei.mir.v2.0.apk) · [GitHub Repository](https://github.com/nyihtut6667-hub/Lernen-bei-mir-)
+
+---
+
+### 🏠 Myitar Eain (မေတ္တာအိမ်)
+
+A community platform for Myanmar people and organisations in Germany — a digital home for news, help, services, and connection.
+
+**Highlights**
+
+- Verified Burmese-language news and community information
+- Jobs, Ausbildung guidance, organisations, and helpful services
+- Community posts, events, and private chat
+- Mobile-first website and Android app
+- Safety, trust, and clear Burmese communication at the centre
+
+**Links:** [Visit Myitar Eain](https://myitar-eain.vercel.app) · [Android App Repository](https://github.com/nyihtut6667-hub/myitar-eain-app)
+
+---
+
+### 💼 Developer Profile
+
+My personal developer and creator profile — projects, story, and contact links in Burmese, English, and German.
+
+**Link:** [nyinyihtut.pages.dev](https://nyinyihtut.pages.dev/)
+
+---
+
+## Tech I Work With
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+---
+
+## What I'm Building Toward
+
+- Helping Myanmar learners reach confident German, step by step
+- Making trusted community information easier to find in Germany
+- Shipping clean, reliable, mobile-first products
+- Learning in public and improving every project with real user feedback
+
+---
+
+## Connect
+
+- 🌐 Developer Profile: [nyinyihtut.pages.dev](https://nyinyihtut.pages.dev/)
+- 📘 Facebook: [facebook.com/share/1N8BobeA6o](https://www.facebook.com/share/1N8BobeA6o/)
+- ✈️ Telegram: [t.me/nyinyihtutjourney](https://t.me/nyinyihtutjourney)
+- 🎵 TikTok: [@thomas.in.deutschlandd](https://www.tiktok.com/@thomas.in.deutschlandd)
+
+---
+
+<div align="center">
+
+**Created by Nyi Nyi Htut**  
+*Language is a bridge. I'm building it for Myanmar people.*
+
+</div>
