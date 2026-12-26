@@ -127,3 +127,11 @@ My personal developer and creator profile — projects, story, and contact links
 *Language is a bridge. I'm building it for Myanmar people.*
 
 </div>
+
+---
+
+## © License
+
+© 2026 Nyi Nyi Htut. **All Rights Reserved.**
+
+My projects are public for viewing only. No copying, redistribution, rebranding, modification, or commercial use is permitted without my prior written permission.
