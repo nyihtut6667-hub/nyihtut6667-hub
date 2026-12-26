@@ -11,8 +11,37 @@
 [![Developer Profile](https://img.shields.io/badge/Developer_Profile-nyinyihtut.pages.dev-0f766e?style=for-the-badge)](https://nyinyihtut.pages.dev/)
 [![Deutsch Lernen bei mir](https://img.shields.io/badge/Deutsch_Lernen_bei_mir-Open_App-0891b2?style=for-the-badge)](https://nyihtut6667-hub.github.io/Lernen-bei-mir-/)
 [![Myitar Eain](https://img.shields.io/badge/Myitar_Eain-Community-7f1d1d?style=for-the-badge)](https://myitar-eain.vercel.app)
+[![Total Downloads](https://img.shields.io/github/downloads/nyihtut6667-hub/Lernen-bei-mir-/total?style=for-the-badge&label=Total%20Downloads&color=0891b2)](https://github.com/nyihtut6667-hub/Lernen-bei-mir-/releases)
 
 </div>
+
+---
+
+<!-- DOWNLOADS:START -->
+### 📥 Total Downloads — 1,129
+
+**Deutsch Lernen bei mir: 1,118 downloads (all versions)**
+
+| Version | Downloads |
+|---|---:|
+| v2.0 | 0 |
+| v1.9 | 21 |
+| v1.8 | 325 |
+| v1.7 | 6 |
+| v1.6 | 7 |
+| v1.5 | 250 |
+| v1.4 | 410 |
+| v1.3 | 99 |
+
+**Myitar Eain Android: 11 downloads (all versions)**
+
+| Version | Downloads |
+|---|---:|
+| v1.2 | 6 |
+| v1.1 | 5 |
+
+*Auto-synced hourly from GitHub Releases · Last sync: 26 Dec 2026, 03:24 UTC*
+<!-- DOWNLOADS:END -->
 
 ---
 
