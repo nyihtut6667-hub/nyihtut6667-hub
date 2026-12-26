@@ -10,15 +10,15 @@
 
 [![Developer Profile](https://img.shields.io/badge/Developer_Profile-nyinyihtut.pages.dev-0f766e?style=for-the-badge)](https://nyinyihtut.pages.dev/)
 [![Deutsch Lernen bei mir](https://img.shields.io/badge/Deutsch_Lernen_bei_mir-Open_App-0891b2?style=for-the-badge)](https://nyihtut6667-hub.github.io/Lernen-bei-mir-/)
-[![Myitar Eain](https://img.shields.io/badge/Myitar_Eain-Community-7f1d1d?style=for-the-badge)](https://myitar-eain.vercel.app)
-[![Total Downloads](https://img.shields.io/github/downloads/nyihtut6667-hub/Lernen-bei-mir-/total?style=for-the-badge&label=Deutsch%20Downloads&color=0891b2)](https://github.com/nyihtut6667-hub/Lernen-bei-mir-/releases)
+[![Myitar Eain Beta Preview](https://img.shields.io/badge/Myitar_Eain-Beta_Preview-7f1d1d?style=for-the-badge)](https://myitar-eain.pages.dev)
+[![Deutsch Downloads](https://img.shields.io/github/downloads/nyihtut6667-hub/Lernen-bei-mir-/total?style=for-the-badge&label=Deutsch%20Downloads&color=0891b2)](https://github.com/nyihtut6667-hub/Lernen-bei-mir-/releases)
 
 </div>
 
 ---
 
 <!-- DOWNLOADS:START -->
-### 📥 Total Downloads — 1,130
+### 📥 Total Downloads — 1,119 (public)
 
 **Deutsch Lernen bei mir: 1,119 downloads (all versions)**
 
@@ -33,14 +33,16 @@
 | v1.4 | 410 |
 | v1.3 | 99 |
 
-**Myitar Eain Android: 11 downloads (all versions)**
+**Myitar Eain Android — Beta Preview: 11 downloads (all versions)**
+
+> 🚧 Beta Preview only — not a public launch yet (စမ်းသပ်ဆဲ Beta Preview သာဖြစ်ပြီး Public launch မလုပ်ရသေးပါ). These beta downloads are not counted in the public total above.
 
 | Version | Downloads |
 |---|---:|
 | v1.2 | 6 |
 | v1.1 | 5 |
 
-*Auto-synced hourly from GitHub Releases · Last sync: 26 Dec 2026, 03:33 UTC*
+*Combined all versions (public + Beta Preview): 1,130 · Auto-synced hourly from GitHub Releases · Last sync: 26 Dec 2026, 03:35 UTC*
 <!-- DOWNLOADS:END -->
 
 ---
@@ -92,9 +94,11 @@ Today, **v2.0 is the final Application version**: future improvements sync autom
 
 ---
 
-### 🏠 Myitar Eain (မေတ္တာအိမ်)
+### 🏠 Myitar Eain (မေတ္တာအိမ်) — Beta Preview
 
-A community platform for Myanmar people and organisations in Germany — a digital home for news, help, services, and connection.
+> 🚧 **Beta Preview only — not a public launch yet.** စမ်းသပ်ဆဲ Beta Preview သာဖြစ်ပြီး Public launch မလုပ်ရသေးပါ။ The source code stays private while testing continues.
+
+A community platform in development for Myanmar people and organisations in Germany — a digital home for news, help, services, and connection.
 
 **Highlights**
 
@@ -104,7 +108,7 @@ A community platform for Myanmar people and organisations in Germany — a digit
 - Mobile-first website and Android app
 - Safety, trust, and clear Burmese communication at the centre
 
-**Links:** [Visit Myitar Eain](https://myitar-eain.vercel.app) · [Android App Repository](https://github.com/nyihtut6667-hub/myitar-eain-app)
+**Link:** [Beta Preview](https://myitar-eain.pages.dev)
 
 ---
 
@@ -163,4 +167,4 @@ My personal developer and creator profile — projects, story, and contact links
 
 © 2026 Nyi Nyi Htut. **All Rights Reserved.**
 
-My projects are public for viewing only. No copying, redistribution, rebranding, modification, or commercial use is permitted without my prior written permission.
+My public projects are public for viewing only; Myitar Eain is a Beta Preview and its source code is private. No copying, redistribution, rebranding, modification, or commercial use is permitted without my prior written permission.
