@@ -11,7 +11,7 @@
 [![Developer Profile](https://img.shields.io/badge/Developer_Profile-nyinyihtut.pages.dev-0f766e?style=for-the-badge)](https://nyinyihtut.pages.dev/)
 [![Deutsch Lernen bei mir](https://img.shields.io/badge/Deutsch_Lernen_bei_mir-Open_App-0891b2?style=for-the-badge)](https://nyihtut6667-hub.github.io/Lernen-bei-mir-/)
 [![Myitar Eain](https://img.shields.io/badge/Myitar_Eain-Community-7f1d1d?style=for-the-badge)](https://myitar-eain.vercel.app)
-[![Total Downloads](https://img.shields.io/github/downloads/nyihtut6667-hub/Lernen-bei-mir-/total?style=for-the-badge&label=Total%20Downloads&color=0891b2)](https://github.com/nyihtut6667-hub/Lernen-bei-mir-/releases)
+[![Total Downloads](https://img.shields.io/github/downloads/nyihtut6667-hub/Lernen-bei-mir-/total?style=for-the-badge&label=Deutsch%20Downloads&color=0891b2)](https://github.com/nyihtut6667-hub/Lernen-bei-mir-/releases)
 
 </div>
 
