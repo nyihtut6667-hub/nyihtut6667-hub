@@ -48,6 +48,19 @@ A free German-learning app for Myanmar speakers, from **A1 to B2**, with Burmese
 
 **Links:** [Open Web App](https://nyihtut6667-hub.github.io/Lernen-bei-mir-/) · [Android v2.0](https://lernen-update.nyihtut6667.workers.dev/Deutsch.Lernen.bei.mir.v2.0.apk) · [GitHub Repository](https://github.com/nyihtut6667-hub/Lernen-bei-mir-)
 
+#### How Deutsch Lernen bei mir evolved
+
+| Version | What changed |
+|---|---|
+| **Early versions** | Core A1–B2 vocabulary and grammar in Burmese + English, Schritte plus Neu and Grammatik aktiv structure, flashcards, survival phrases, and recorded German voice |
+| **v1.3–v1.4** | Android app and stable GitHub web link, floating glass Dict, dictionary search, German videos with Burmese subtitles, and easy sharing on Facebook and Telegram |
+| **v1.5** | Cleaner study screens, more lessons and screenshots, and a more complete mobile learning experience |
+| **v1.6–v1.8** | Live content auto-sync for installed apps, Speaking Lab, Shadowing, AI Conversation Partner, Visual Memory, CEFR placement test, Daily Loop, and permanent on-device progress |
+| **v1.9** | Original male German voice restored across the app, closest male voice for missing recordings, smoother Slow playback, two themes (Dark Teal and Clear iOS), Pronunciation, Dictionary upgrade, and improved update flow |
+| **v2.0 — current** | Native Android microphone for AI Conversation and Read aloud, Verb Wheel with search across thousands of verbs, Artikel Checker for der/die/das, Ausbildung Search, Online AI with multi-model fallback, sound fixes, and silent Auto UpToDate Sync for content, features, and sounds |
+
+Today, **v2.0 is the final Application version**: future improvements sync automatically to the website and installed app, so learners do not need to download a new APK for every update.
+
 ---
 
 ### 🏠 Myitar Eain (မေတ္တာအိမ်)
