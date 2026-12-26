@@ -47,6 +47,27 @@
 
 ---
 
+## 🧪 Testing & Quality — Deutsch Lernen bei mir
+
+> **Build → check bugs → test → test again → deploy → Auto UpToDate Sync** to the website and application.
+
+Latest deep test run: **26 December 2026**
+
+| Check | Result |
+|---|---:|
+| Functional interactions | **500 / 500 passed** (run before and after fixes) |
+| Sound decode checks | **500 / 500 passed** (run before and after fixes) |
+| Recorded German audio clips validated | **2,876 / 2,876** across **142** audio bundles |
+| Bug-check assertions | **2,122** baseline · **2,115** after fixes |
+| UI audit | **2,024 / 2,026 assertions passed** · **828** interactions |
+| Random UI walk | **400 steps** |
+| Audio playback simulation | **1,050 taps** |
+| Slow-playback checks | **60** real clips |
+| Screen sizes checked | **320–1920 px**, dark and light themes, **0 overflow** |
+| Free AI review | **4 of 6** models reviewed the project |
+
+Bugs found during testing were fixed, retested, deployed, and synced automatically to the website and installed application. Testing covers vocabulary, grammar, Dictionary, Artikel Checker, Verb Wheel, Q&A, speaking, shadowing, sounds, Slow playback, navigation, themes, and mobile layouts.
+
 ## About Me
 
 Hello, I'm **Nyi Nyi Htut**, a developer and content creator from Myanmar, now based in Germany.
