@@ -51,22 +51,19 @@
 
 > **Build → check bugs → test → test again → deploy → Auto UpToDate Sync** to the website and application.
 
-Latest deep test run: **26 December 2026**
+Latest deep test run: **27 December 2026** · current synced build **2.0.32**
 
 | Check | Result |
 |---|---:|
-| Functional interactions | **500 / 500 passed** (run before and after fixes) |
-| Sound decode checks | **500 / 500 passed** (run before and after fixes) |
-| Recorded German audio clips validated | **2,876 / 2,876** across **142** audio bundles |
-| Bug-check assertions | **2,122** baseline · **2,115** after fixes |
-| UI audit | **2,024 / 2,026 assertions passed** · **828** interactions |
-| Random UI walk | **400 steps** |
-| Audio playback simulation | **1,050 taps** |
-| Slow-playback checks | **60** real clips |
+| Feature interactions | **1,100 / 1,100 passed** |
+| Listen + Slow playback simulations | **1,000 / 1,000 passed** |
+| Playable recorded German clips validated | **3,288** |
+| Curated Listen/Slow texts missing a recording | **0** |
+| QC regression after fixes | **28 / 28 passed, twice** |
 | Screen sizes checked | **320–1920 px**, dark and light themes, **0 overflow** |
-| Free AI review | **4 of 6** models reviewed the project |
+| Online AI Deep samples | Q&A, Conversation, Writing, Artikel and Dictionary checked live |
 
-Bugs found during testing were fixed, retested, deployed, and synced automatically to the website and installed application. Testing covers vocabulary, grammar, Dictionary, Artikel Checker, Verb Wheel, Q&A, speaking, shadowing, sounds, Slow playback, navigation, themes, and mobile layouts.
+Bugs found during testing were fixed, retested, deployed, and synced automatically to the website and installed application. Headless tests do not replace real-phone checks for audible sound and microphone behaviour.
 
 ## About Me
 
@@ -109,7 +106,7 @@ A free German-learning app for Myanmar speakers, from **A1 to B2**, with Burmese
 | **v1.5** | Cleaner study screens, more lessons and screenshots, and a more complete mobile learning experience |
 | **v1.6–v1.8** | Live content auto-sync for installed apps, Speaking Lab, Shadowing, AI Conversation Partner, Visual Memory, CEFR placement test, Daily Loop, and permanent on-device progress |
 | **v1.9** | Original male German voice restored across the app, closest male voice for missing recordings, smoother Slow playback, two themes (Dark Teal and Clear iOS), Pronunciation, Dictionary upgrade, and improved update flow |
-| **v2.0 — current** | Native Android microphone for AI Conversation and Read aloud, Verb Wheel with search across thousands of verbs, Artikel Checker for der/die/das, Ausbildung Search, Online AI with multi-model fallback, sound fixes, and silent Auto UpToDate Sync for content, features, and sounds |
+| **v2.0 — current** | Native Android microphone for AI Conversation and Read aloud, Verb Wheel with search across thousands of verbs, Artikel Checker for der/die/das, Online AI Deep answers with multi-model fallback, Daily Lesson Path, sound fixes, and silent Auto UpToDate Sync for content, features, and sounds |
 
 Today, **v2.0 is the final Application version**: future improvements sync automatically to the website and installed app, so learners do not need to download a new APK for every update.
 
@@ -124,8 +121,8 @@ A community platform in development for Myanmar people and organisations in Germ
 **Highlights**
 
 - Verified Burmese-language news and community information
-- Jobs, Ausbildung guidance, organisations, and helpful services
-- Community posts, events, and private chat
+- Jobs, Ausbildung Search (18 occupations, official Bundesagentur für Arbeit application route), organisations, and helpful services
+- Community posts, events, and personal chat (not E2EE yet)
 - Mobile-first website and Android app
 - Safety, trust, and clear Burmese communication at the centre
 
@@ -143,10 +140,13 @@ My personal developer and creator profile — projects, story, and contact links
 
 ## Tech I Work With
 
+JavaScript/TypeScript is my main stack for websites, applications and animation. I use Python for AI, data, automation and test scripts.
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
