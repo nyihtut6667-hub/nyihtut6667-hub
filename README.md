@@ -18,13 +18,13 @@
 ---
 
 <!-- DOWNLOADS:START -->
-### 📥 Total Downloads — 1,299 (public)
+### 📥 Total Downloads — 1,300 (public)
 
-**Deutsch Lernen bei mir: 1,299 downloads (all versions)**
+**Deutsch Lernen bei mir: 1,300 downloads (all versions)**
 
 | Version | Downloads |
 |---|---:|
-| v2.0 | 96 |
+| v2.0 | 97 |
 | v1.9 | 22 |
 | v1.8 | 364 |
 | v1.7 | 6 |
@@ -42,7 +42,7 @@
 | v1.2 | 6 |
 | v1.1 | 5 |
 
-*Combined all versions (public + Beta Preview): 1,310 · Auto-synced hourly from GitHub Releases · Last sync: 31 Dec 2026, 05:00 UTC*
+*Combined all versions (public + Beta Preview): 1,311 · Auto-synced hourly from GitHub Releases · Last sync: 31 Dec 2026, 05:58 UTC*
 <!-- DOWNLOADS:END -->
 
 ---
