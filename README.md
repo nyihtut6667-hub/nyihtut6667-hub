@@ -18,9 +18,9 @@
 ---
 
 <!-- DOWNLOADS:START -->
-### 📥 Total Downloads — 1,322 (public)
+### 📥 Total Downloads — 1,324 (public)
 
-**Deutsch Lernen bei mir: 1,322 downloads (all versions)**
+**Deutsch Lernen bei mir: 1,324 downloads (all versions)**
 
 | Version | Downloads |
 |---|---:|
@@ -30,7 +30,7 @@
 | v1.7 | 6 |
 | v1.6 | 7 |
 | v1.5 | 254 |
-| v1.4 | 457 |
+| v1.4 | 459 |
 | v1.3 | 104 |
 
 **Myitar Eain Android — Beta Preview: 11 downloads (all versions)**
@@ -42,7 +42,7 @@
 | v1.2 | 6 |
 | v1.1 | 5 |
 
-*Combined all versions (public + Beta Preview): 1,333 · Auto-synced hourly from GitHub Releases · Last sync: 31 Dec 2026, 14:03 UTC*
+*Combined all versions (public + Beta Preview): 1,335 · Auto-synced hourly from GitHub Releases · Last sync: 31 Dec 2026, 14:57 UTC*
 <!-- DOWNLOADS:END -->
 
 ---
